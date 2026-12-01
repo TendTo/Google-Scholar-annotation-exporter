@@ -10,7 +10,7 @@
     "zip": "zip -r extension.zip _locales dist/* manifest.json assets README.md LICENSE"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "chrome-types": "^0.1.465",
     "handlebars": "^4.7.10",
     "pdfjs-serverless": "^2.1.2",
