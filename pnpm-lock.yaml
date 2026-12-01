@@ -18,8 +18,8 @@ importers:
         specifier: ^4.7.10
         version: 4.7.10
       pdfjs-serverless:
-        specifier: ^2.1.0
-        version: 2.1.0
+        specifier: ^2.1.2
+        version: 2.1.2
       rolldown:
         specifier: ^1.3.4
         version: 1.3.4
@@ -298,9 +298,8 @@ packages:
   pathe@2.0.3:
     resolution: {integrity: sha512-WUjGcAqP1gQacoQe+OBJsFA7Ld4DyXuUIjZ5cc75cLHvJ7dtNsTugphxIADwspS+AraAUePCKrSVtPLFj/F88w==}
 
-  pdfjs-serverless@2.1.0:
-    resolution: {integrity: sha512-3y/fAJuPPJKxV2cknQ+J7y2xtWEX8I1r3Pfx563Xz7RvnHzLaKadywMYwUFZQ7AweyVkM5Eokoz0UQVuQ5UFuw==}
-    engines: {node: '>=24'}
+  pdfjs-serverless@2.1.2:
+    resolution: {integrity: sha512-fvJQpnCxdzqN/t8jKUuogQOMMd7v3c3uAbDU/Lz1u6wkoP7lJWj2bEwNL4SccF8JSPG543UcXVuLBa4iLy1AlA==}
 
   picomatch@4.0.7:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
@@ -543,7 +542,7 @@ snapshots:
 
   pathe@2.0.3: {}
 
-  pdfjs-serverless@2.1.0: {}
+  pdfjs-serverless@2.1.2: {}
 
   picomatch@4.0.7: {}
 
