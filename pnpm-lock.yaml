@@ -12,8 +12,8 @@ importers:
         specifier: ^26.6.11
         version: 26.6.11
       chrome-types:
-        specifier: ^0.1.465
-        version: 0.1.465
+        specifier: ^0.1.469
+        version: 0.1.469
       handlebars:
         specifier: ^4.7.10
         version: 4.7.10
@@ -281,8 +281,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  chrome-types@0.1.465:
-    resolution: {integrity: sha512-pbWvxOzinoMkXO9/QyFB2hHHw+mazKSPnU8iATS36frtkPu/3POobzyZNMeFSVShvzGd3i8n/RuKaXmJxee5og==}
+  chrome-types@0.1.469:
+    resolution: {integrity: sha512-Xq5kmr23+2eZV+KmWvnYqxhra37S8YE2BPPuumdKRAr+Kwfrz2UWhl0L9MGWCWB6itpDkAG9Qu7uFBr+dlA3nQ==}
 
   handlebars@4.7.10:
     resolution: {integrity: sha512-P5VJMVM7qgBn6vjXMw8WG9uVI+ncf2pi72j4de4yz5ZULLj2RGqLYaKOYGsgyrViQ0tePOVlN1tDCCXXtFqXKg==}
@@ -525,7 +525,7 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  chrome-types@0.1.465: {}
+  chrome-types@0.1.469: {}
 
   handlebars@4.7.10:
     dependencies:
