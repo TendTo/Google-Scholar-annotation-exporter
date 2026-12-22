@@ -49,7 +49,7 @@ jobs:
         with:
           name: extension
       - name: Create release
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         with:
           config-name: templates/release-template.yml
       - name: Publish Chrome Extension
